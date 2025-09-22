@@ -1,0 +1,20 @@
+name: controle
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - pip
+  - ipython
+  - jupyter
+  - nbconvert
+  - matplotlib
+  - nb_conda_kernels
+
+  - pip:
+      - python-control
+      - jupyter-book
+      - ghp-import
